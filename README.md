@@ -46,6 +46,7 @@ My packages are free and maintained in my free time. If they are useful to you, 
 | ---------------------------- | --------------- | ------------------------ |
 | [![][gsgd-badge]][gsgd-repo] | ![][gsgd-stars] | [![][gsgd-dl]][gsgd-npm] |
 | [![][gss-badge]][gss-repo]   | ![][gss-stars]  | [![][gss-dl]][gss-npm]   |
+| [![][ys-badge]][ys-repo]     | ![][ys-stars]   | [![][ys-dl]][ys-npm]     |
 | [![][rrm-badge]][rrm-repo]   | ![][rrm-stars]  | [![][rrm-dl]][rrm-npm]   |
 | [![][rgps-badge]][rgps-repo] | ![][rgps-stars] | [![][rgps-dl]][rgps-npm] |
 | [![][rsp-badge]][rsp-repo]   | ![][rsp-stars]  | [![][rsp-dl]][rsp-npm]   |
@@ -88,6 +89,14 @@ My packages are free and maintained in my free time. If they are useful to you, 
 [gss-stars]: https://img.shields.io/github/stars/cedricdelpoux/strava-sync?style=flat-square&labelColor=343b41&label=Stars
 [gss-dl]: https://img.shields.io/npm/dt/gatsby-source-strava.svg?style=flat-square&label=Downloads
 [gss-npm]: https://www.npmjs.com/package/gatsby-source-strava
+
+<!-- youtube-videos-sync -->
+
+[ys-badge]: https://img.shields.io/static/v1?style=flat-square&label=%20&message=youtube-videos-sync&color=000605&logo=github&logoColor=white&labelColor=000605
+[ys-repo]: https://github.com/cedricdelpoux/youtube-videos-sync
+[ys-stars]: https://img.shields.io/github/stars/cedricdelpoux/youtube-videos-sync?style=flat-square&labelColor=343b41&label=Stars
+[ys-dl]: https://img.shields.io/npm/dt/gatsby-source-youtube.svg?style=flat-square&label=Downloads
+[ys-npm]: https://www.npmjs.com/package/gatsby-source-youtube
 
 <!-- walkingpad-menu-bar -->
 
